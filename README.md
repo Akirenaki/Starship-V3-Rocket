@@ -1,5 +1,7 @@
 # Starship V3: Two-Stage Retropropulsive Landing Study
 
+**This repo was made after the competition ended to preserve our deisgn, not a record of our progress!!**
+
 A two-stage, parachute-free rocket designed and simulated in OpenRocket for **BIRST 2026** (Brazilian International Rocket Simulation Tournament), Level 3, "Falcon Rocket" challenge.
 
 The rocket replays the Falcon 9 Crew-9 launch from Cape Canaveral using a real wind profile, climbs to a 3,000 m apogee, separates its stages, and tries to land both using timed engine burns only: no parachutes, no active guidance.
